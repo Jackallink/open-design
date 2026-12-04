@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "skill-plugin-mx8dqtb5",
+  "title": "炎凰数据设计系统",
+  "version": "0.1.0",
+  "description": "--- name: yanhuangdata-design-system description: 使用炎凰数据官网抽取的品牌 tokens、语气、图像和布局规则生成中文 B2B 数据平台设计。 user-invocable: true ---",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

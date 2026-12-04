@@ -1,0 +1,19 @@
+{
+  "candidateId": "444cc772-8c1f-4850-823e-1dbe905792d6",
+  "projectId": "brand-yanhuangdata-b5d22c",
+  "runId": "3c9631c5-43c3-4690-880d-d70c1d5e3d68",
+  "conversationId": "ff2aeeed-52e6-429e-8b02-3ea08c1d4b6c",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1784556502262
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 2804,
+      "copied": true
+    }
+  ]
+}
